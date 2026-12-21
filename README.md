@@ -1,7 +1,7 @@
 # 🚲 Lyft Bikes Chicago Data Analysis
 
 [![R](https://img.shields.io/badge/Language-R-276DC3?style=flat&logo=r)](bikes_analysis.md)
-[![Tableau](https://img.shields.io/badge/Tableau-Dashboard-E97627?style=flat&logo=tableau&logoColor=white)](TU_LINK_DE_TABLEAU_AQUI)
+[![Tableau](https://img.shields.io/badge/Tableau-Dashboard-E97627?style=flat&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/leandro.soares5108/viz/Libro1_17978843620930/Dashboard1)
 
 An end-to-end data analysis project exploring bike-sharing usage dynamics, rider behavior, and trip trends in Chicago using **R** and **Tableau**.
 
