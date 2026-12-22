@@ -5,7 +5,7 @@
 
 An end-to-end data analysis project exploring bike-sharing usage dynamics, rider behavior, and trip trends in Chicago using **R** and **Tableau**.
 
-![Tableau Dashboard Preview](dashboard_preview.png)
+![Tableau Dashboard Preview](dashboard_preview_bike.png)
 
 ---
 
